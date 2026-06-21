@@ -1,78 +1,146 @@
 <!DOCTYPE html>
-<html lang="fa">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DRAMIR Minecraft</title>
 
 <style>
-body{
-    margin:0;
-    font-family:Arial,sans-serif;
-    background:#111;
-    color:white;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #87CEEB, #e0f6ff);
+    color: #fff;
 }
 
-header{
-    background:#00bfff;
-    padding:20px;
-    text-align:center;
+/* HEADER */
+header {
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
-h1{
-    margin:0;
+/* NAV */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: rgba(0,0,0,0.3);
+    padding: 10px;
 }
 
-.container{
-    padding:20px;
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
 }
 
-.card{
-    background:#1e1e1e;
-    padding:15px;
-    border-radius:10px;
-    margin-bottom:15px;
+nav a:hover {
+    background: #00aaff;
 }
 
-.btn{
-    display:inline-block;
-    background:#00bfff;
-    color:white;
-    text-decoration:none;
-    padding:10px 15px;
-    border-radius:5px;
+/* MAIN */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+/* CARD */
+.card {
+    background: rgba(0,0,0,0.35);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+    backdrop-filter: blur(6px);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: rgba(0,0,0,0.5);
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #00aaff;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #0077aa;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.4);
+    margin-top: 30px;
 }
 </style>
 
 </head>
+
 <body>
 
 <header>
-    <h1>DRAMIR Minecraft</h1>
-    <p>دانلود مود، مپ و تکسچر پک ماینکرفت</p>
+🌤 DRAMIR MINECRAFT HUB
 </header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Mods</a>
+<a href="#">Maps</a>
+<a href="#">Shaders</a>
+<a href="#">Contact</a>
+</nav>
 
 <div class="container">
 
-    <div class="card">
-        <h2>Lucky Block Mod</h2>
-        <p>مود لاکی بلاک برای ماینکرفت</p>
-        <a class="btn" href="#">دانلود</a>
-    </div>
+<div class="card">
+<h3>🔥 Hardcore World</h3>
+<p>Download my hardcore survival world</p>
+<a class="btn" href="#">Download</a>
+</div>
 
-    <div class="card">
-        <h2>Shaders Pack</h2>
-        <p>شیدر خفن برای گرافیک بهتر</p>
-        <a class="btn" href="#">دانلود</a>
-    </div>
+<div class="card">
+<h3>⚡ Sky Shader Pack</h3>
+<p>Beautiful sky and lighting</p>
+<a class="btn" href="#">Download</a>
+</div>
 
-    <div class="card">
-        <h2>Survival Map</h2>
-        <p>مپ بقا با چالش‌های مختلف</p>
-        <a class="btn" href="#">دانلود</a>
-    </div>
+<div class="card">
+<h3>🏠 Modern House Map</h3>
+<p>Luxury modern house world</p>
+<a class="btn" href="#">Download</a>
+</div>
+
+<div class="card">
+<h3>🧱 PvP Texture Pack</h3>
+<p>Better FPS + clean textures</p>
+<a class="btn" href="#">Download</a>
+</div>
 
 </div>
+
+<footer>
+© 2026 DRAMIR | Minecraft Hub
+</footer>
 
 </body>
 </html>
